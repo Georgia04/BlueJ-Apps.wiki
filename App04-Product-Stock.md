@@ -1,4 +1,4 @@
-# App04: Product Stock Control
+# App04: Product Stock 
 ## Description
 The applications is used to keep track of the quantity of a set of products that are bought and sold.  
 Each product must contain a name, and id and the quantity currently in stock.
