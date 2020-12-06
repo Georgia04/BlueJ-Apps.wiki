@@ -61,6 +61,7 @@ Whenever you have a piece of data that only has a limited range of values, an en
         }
      }
 ~~~
+
 This concept is introduced in Chapter 6 of BlueJ
 ## Testing
 To be completed by the student
