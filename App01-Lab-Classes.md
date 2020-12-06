@@ -20,4 +20,4 @@ Requirements Testing Part 1 Requirements Testing Part 2.
 The links go the the test files in the repository code.
 [Example of Testing](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/app01-lab-classes/app01-Testing.txt)
 ## Evaluation
-Many students can sign in to LabClass but only one of the students can't have access to LabClass. The student can have access to one Course. Multiple students can not have access to the Course. The LabClass and the Course are not connected to each other. Courses have to hold multiplicate LabClasses.
+Multiple students can sign in to LabClass but only one of the students can't have access to LabClass. The student can have access a single Course but he Course can not access to multiple students. There is no user interface and the program can only be used in BlueJ The LabClass and the Course are not connected to each other. Courses have to hold multiplicate LabClasses.
