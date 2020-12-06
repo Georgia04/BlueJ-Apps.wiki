@@ -61,3 +61,9 @@ Whenever you have a piece of data that only has a limited range of values, an en
         }
      }
 
+# Testing
+To be completed by the student
+
+# Evaluation
+To be completed by the student
+
