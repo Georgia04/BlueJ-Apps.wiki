@@ -27,23 +27,20 @@ Whenever you have values in a program that are not going to be changed, it is be
 This concept is not introduced until Chapter 5 in BlueJ, and you can use a variable instead.  In the next Chapter 3 they use literals, 60 and 24.  Although in this case they may be instantly recognised, constants like MINUTES_IN_HOUR and HOURS_IN_DAY make the program clearer and easier to read.
 #### Dates
 There is a Date data type in Java in the java.util package which can be used as shown below, but for simplicity you can simply use a String e.g. "15/Sep/2020" as this concepts is not covered in BlueJ.
-~~~java
+
     import java.util.Date;
     ...
     private Date today = new Date();
-~~~
-By creating a new date, the variable will contain today's date.
-In order to print out a date in the correct local date form you will need a SimpleDateFormat
-~~~java
+By creating a new date, the variable will contain today's date. In order to print out a date in the correct local date form you will need a SimpleDateFormat
+
     import java.text.SimpleDateFormat;
     ...
     private SimpleDateFormat formatter = new SimpleDateFormat("dd/MMM/yyyy");
     ...
     String date = formatter.format(currentTicket.getDate());
-~~~
-#### Enumerations
-Whenever you have a piece of data that only has a limited range of values, an enumeration is the best way to go.  So for example you could define Coin as where P10 has a value of 10, and P20 a value of 20.  Without the values in parenthases the values are numbered 0,1,2,3 etc.
-~~~java
+Enumerations
+Whenever you have a piece of data that only has a limited range of values, an enumeration is the best way to go. So for example you could define Coin as where P10 has a value of 10, and P20 a value of 20. Without the values in parenthases the values are numbered 0,1,2,3 etc.
+
     public enum Coin
     {
         P10 (10),
